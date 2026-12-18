@@ -431,6 +431,7 @@ class Aperture3DCoherent(Scene):
         )
         plot_group.remove(G_dot)
 
+        plot_group.remove(G_dot)
         self.play(
             FadeOut(G_dot),
             run_time=0.5,
