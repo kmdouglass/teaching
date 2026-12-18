@@ -31,8 +31,8 @@
      inkscape:document-units="mm"
      showgrid="true"
      inkscape:zoom="4"
-     inkscape:cx="146.625"
-     inkscape:cy="107.5"
+     inkscape:cx="140.125"
+     inkscape:cy="88.25"
      inkscape:window-width="2560"
      inkscape:window-height="1369"
      inkscape:window-x="-8"
@@ -375,22 +375,22 @@
                    y="67.831268">Fourier plane conjugates</tspan></text>
               <path
                  style="fill:none;stroke:#b4b4b4;stroke-width:0.204327;stroke-dasharray:0.817308, 0.817308;stroke-dashoffset:0;stroke-opacity:1"
-                 d="M 62.843018,41.881687 V 54.856474"
+                 d="M 43.380835,41.881688 V 54.856475"
                  id="path8731" />
               <path
-                 style="fill:none;stroke:#000000;stroke-width:0.12259642;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;marker-end:url(#Arrow1)"
-                 d="M 71.492877,54.856476 H 62.843018"
+                 style="fill:none;stroke:#000000;stroke-width:0.122596;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;marker-end:url(#Arrow1)"
+                 d="M 71.492877,41.881687 H 43.380836"
                  id="path8733" />
               <text
                  xml:space="preserve"
                  style="font-size:2.29306px;line-height:1;text-align:center;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:#000000;stroke-width:0.0408655;stroke-linecap:butt;stroke-dasharray:none"
-                 x="67.167946"
-                 y="57.01894"
+                 x="65.348633"
+                 y="41.017586"
                  id="text8739"><tspan
                    sodipodi:role="line"
                    style="font-style:italic;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:2.29306px;font-family:Arial;-inkscape-font-specification:'Arial, Italic';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;text-align:center;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.0408655;stroke-dasharray:none;stroke-opacity:1"
-                   x="67.167946"
-                   y="57.01894"
+                   x="65.348633"
+                   y="41.017586"
                    id="tspan8737">z<tspan
    style="font-size:65%;baseline-shift:sub"
    id="tspan8741">p</tspan></tspan></text>
@@ -432,6 +432,23 @@
                    id="tspan1145">z<tspan
    style="font-size:65%;baseline-shift:sub"
    id="tspan1149">o</tspan></tspan></text>
+              <path
+                 style="fill:none;stroke:#000000;stroke-width:0.122596;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;marker-end:url(#Arrow1)"
+                 d="M 71.492877,54.856476 H 67.167948"
+                 id="path384" />
+              <text
+                 xml:space="preserve"
+                 style="font-size:2.29306px;line-height:1;text-align:center;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:#000000;stroke-width:0.0408655;stroke-linecap:butt;stroke-dasharray:none"
+                 x="69.258446"
+                 y="57.01894"
+                 id="text492"><tspan
+                   sodipodi:role="line"
+                   style="font-style:italic;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:2.29306px;font-family:Arial;-inkscape-font-specification:'Arial, Italic';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;text-align:center;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.0408655;stroke-dasharray:none;stroke-opacity:1"
+                   x="69.258446"
+                   y="57.01894"
+                   id="tspan490">z<tspan
+   style="font-size:65%;baseline-shift:sub"
+   id="tspan494">B</tspan></tspan></text>
             </g>
             <path
                style="fill:#000000;stroke:#000000;stroke-width:0.204327;stroke-dasharray:none;marker-start:url(#marker2881);marker-end:url(#Arrow2)"
